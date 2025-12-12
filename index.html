@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List Dark Theme</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        <h1 class="app-title">Todo List</h1>
+
+        <form id="todo-form" class="input-section">
+            <input type="text" id="todo-input" class="dark-input input-task" placeholder="Add a todo..." required>
+            <input type="date" id="date-input" class="dark-input input-date" required>
+            <button type="submit" class="btn-add">
+                <i class="fas fa-plus"></i>
+            </button>
+        </form>
+
+        <div class="actions-section">
+            <div class="filter-container">
+                <select class="filter-select dark-btn">
+                    <option value="all">FILTER: ALL</option>
+                    <option value="completed">COMPLETED</option>
+                    <option value="uncompleted">ACTIVE</option>
+                </select>
+            </div>
+            <button id="delete-all-btn" class="dark-btn btn-delete-all">DELETE ALL</button>
+        </div>
+
+        <div class="table-header">
+            <span>TASK</span>
+            <span>DUE DATE</span>
+            <span>STATUS</span>
+            <span>ACTIONS</span>
+        </div>
+
+        <div class="todo-list-container">
+            <p id="empty-message" class="empty-message">No task found</p>
+            
+            <ul class="todo-list">
+                </ul>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
